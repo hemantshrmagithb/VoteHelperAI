@@ -6,6 +6,7 @@ import SimulatorPage from './pages/SimulatorPage';
 import VotingGuidePage from './pages/VotingGuidePage';
 import MythBusterPage from './pages/MythBusterPage';
 import AIChatPage from './pages/AIChatPage';
+import AboutPage from './pages/AboutPage';
 
 function App() {
   const [activePage, setActivePage] = useState('home');
@@ -19,7 +20,7 @@ function App() {
   useEffect(() => {
     const handleHashChange = () => {
       const hash = window.location.hash.replace('#', '');
-      if (['home', 'simulator', 'voting-guide', 'myth-buster', 'ai-chat'].includes(hash)) {
+      if (['home', 'simulator', 'voting-guide', 'myth-buster', 'ai-chat', 'about'].includes(hash)) {
         setActivePage(hash);
       } else {
         setActivePage('home');
@@ -52,6 +53,8 @@ function App() {
         return <MythBusterPage {...pageProps} />;
       case 'ai-chat':
         return <AIChatPage {...pageProps} />;
+      case 'about':
+        return <AboutPage />;
       default:
         return <HomePage onNavigate={navigateTo} {...pageProps} />;
     }

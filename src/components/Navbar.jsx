@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { Home, Play, BookOpen, Shield, MessageSquare, Settings, Menu, X, Sparkles } from 'lucide-react';
+import { Home, Play, BookOpen, Shield, MessageSquare, Info, Settings, Menu, X, Sparkles } from 'lucide-react';
 
 const navItems = [
   { id: 'home', label: 'Home', icon: Home },
@@ -7,6 +7,7 @@ const navItems = [
   { id: 'voting-guide', label: 'Voting Guide', icon: BookOpen },
   { id: 'myth-buster', label: 'Myth Buster', icon: Shield },
   { id: 'ai-chat', label: 'AI Chat', icon: MessageSquare },
+  { id: 'about', label: 'About', icon: Info },
 ];
 
 const Navbar = ({ activePage, onNavigate, onOpenSettings }) => {
