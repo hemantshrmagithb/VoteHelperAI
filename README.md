@@ -4,12 +4,12 @@
 
 VoteHelper AI combines a step-by-step voting guide, scenario-based election simulator, searchable myth library, and conversational election assistant in one responsive React application.
 
-[![Live Demo](https://img.shields.io/badge/Live-Demo-4F46E5?style=for-the-badge)](https://votehelperai-640009687566.asia-south1.run.app)
+
 [![React](https://img.shields.io/badge/React-19-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)](https://react.dev/)
 [![Vite](https://img.shields.io/badge/Vite-8-646CFF?style=for-the-badge&logo=vite&logoColor=white)](https://vite.dev/)
 [![Tailwind CSS](https://img.shields.io/badge/Tailwind-CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)](https://tailwindcss.com/)
 
-> **Demo:** https://votehelperai-640009687566.asia-south1.run.app
+
 
 ---
 
